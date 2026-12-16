@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f1f3f4">
+<title>Simulador: páginas trampa y ventanas emergentes</title>
+<link rel="preload" href="fuentes/roboto-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/sim.761a4c2520.css">
+</head>
+<body>
+<header id="barra-curso">
+<a id="ca-volver" href="/practicar/">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="ca-pc">Volver a CIBERAULA</span><span class="ca-movil">Volver</span>
+</a>
+<p id="franja" role="note"><span class="ca-pc">Simulación del curso · Nada de esto es real</span><span class="ca-movil">Simulación · Nada es real</span></p>
+<div id="curso-botones">
+<div id="marcador" hidden><span>Puntos:</span> <strong id="marc-num" aria-live="polite">0</strong></div>
+<button id="btn-docente" hidden>
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3V11M21.5 9v5"/></svg>
+<span>Docente</span>
+</button>
+<button id="btn-voz" class="conmuta" aria-pressed="true">
+<svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-9l-5 4v-4H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></svg>
+<svg class="no" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-9l-5 4v-4H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1z"/><path d="M3 3l18 18"/></svg>
+<span class="conmuta-txt">Voz: sí</span>
+</button>
+<button id="btn-sonido" class="conmuta" aria-pressed="true">
+<svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg>
+<svg class="no" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 10l5 5M21 10l-5 5"/></svg>
+<span class="conmuta-txt">Sonido: sí</span>
+</button>
+</div>
+</header>
+<main id="nav">
+<div id="nav-tira"><div id="nav-tira-lista"></div><span class="tira-mas" aria-hidden="true">+</span></div>
+<div id="nav-barra">
+<button id="nav-btn-atras" aria-label="Atrás"><svg viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg></button>
+<button id="nav-btn-adelante" class="solo-pc" aria-label="Adelante" disabled><svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></button>
+<button id="nav-btn-recargar" class="solo-pc" aria-label="Volver a cargar"><svg viewBox="0 0 24 24"><path d="M17.65 6.35C16.2 4.9 14.21 4 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08c-.82 2.33-3.04 4-5.65 4-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg></button>
+<div id="nav-url">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+<span id="nav-url-txt"></span>
+</div>
+<button id="nav-btn-pestanas" aria-label="Pestañas abiertas"><span id="nav-num">1</span></button>
+<button id="nav-btn-menu" aria-label="Menú del navegador"><svg viewBox="0 0 24 24"><path d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/></svg></button>
+</div>
+<div id="nav-carga"><i></i></div>
+<div id="nav-cuerpo">
+<div id="nav-pagina"></div>
+<div id="nav-capas"><div id="nav-capas-caja"></div></div>
+<div id="nav-consecuencia" hidden></div>
+<div id="nav-pestanas" hidden></div>
+<div id="nav-menu" hidden>
+<button data-m="nueva">Nueva pestaña</button>
+<button data-m="cerrar-todas">Cerrar todas las pestañas</button>
+</div>
+</div>
+</main>
+<div id="bloqueo" hidden></div>
+<div id="foco" hidden></div>
+<div id="dedo" hidden></div>
+<section id="narracion" hidden aria-live="polite">
+<p id="narr-texto"></p>
+<div class="narr-botones">
+<button id="narr-repetir">Repetir</button>
+<button id="narr-siguiente">Siguiente</button>
+</div>
+</section>
+<div id="aviso" hidden role="status"></div>
+<div id="modal" hidden><div id="modal-caja" role="dialog" aria-modal="true"></div></div>
+<script src="js/sim.07533b3abb.js"></script>
+</body>
+</html>

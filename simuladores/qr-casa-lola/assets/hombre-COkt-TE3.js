@@ -1,0 +1,1 @@
+var e=new URL(`hombre-B9bn0LTx.glb`,import.meta.url).href;export{e as t};

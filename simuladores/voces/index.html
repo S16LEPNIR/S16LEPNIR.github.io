@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#2E0C4C">
+<title>Simulador: voces creadas por IA</title>
+<script>
+/* Mismo tema y tamaño de letra que la persona haya elegido en el portal */
+(function (h) { var t, l; try { t = localStorage.getItem('ca-tema'); l = localStorage.getItem('ca-letra') } catch (e) {}
+h.dataset.tema = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro'); if (l) h.dataset.letra = l })(document.documentElement)
+</script>
+<link rel="stylesheet" href="css/sim.7326e0c6f7.css">
+</head>
+<body>
+<header class="barra-sim">
+<a class="barra-volver" href="/practicar/">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="ca-pc">Volver a CIBERAULA</span><span class="ca-movil">Volver</span>
+</a>
+<p class="barra-aviso" role="note"><span class="ca-pc">Simulación del curso · Nada de esto es real</span><span class="ca-movil">Simulación · Nada es real</span></p>
+</header>
+<main>
+<h1 class="vh">Voces creadas por inteligencia artificial</h1>
+<div class="escena" id="escena" aria-hidden="true">
+<svg class="plano" id="plano" viewBox="0 0 200 240" hidden>
+<path d="M100 18c48 0 70 34 70 84 0 62-36 116-70 116s-70-54-70-116c0-50 22-84 70-84z" fill="#8E4CC6" stroke="#D9BFF5" stroke-width="3"/>
+<path d="M56 104q15 9 30 0M114 104q15 9 30 0M100 108v36q-9 5-13 0" stroke="#2E0C4C" stroke-width="4"/>
+<ellipse id="plano-boca" cx="100" cy="172" rx="22" ry="3" fill="#2E0C4C" stroke="none"/>
+</svg>
+</div>
+<div class="panel">
+<section class="tarjeta">
+<label for="voz">Elige una voz</label>
+<select id="voz"></select>
+<label for="texto">Escribe lo que quieres que diga</label>
+<textarea id="texto" rows="3" maxlength="200" autocomplete="off">Hola, soy una voz creada por ordenador. ¿Te parezco una persona de verdad?</textarea>
+<button type="button" class="boton principal" id="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13l10.5-6.5z" fill="currentColor"/><path class="i-stop" d="M7 7h10v10H7z" fill="currentColor"/></svg><span>Escuchar</span></button>
+<p class="estado" id="estado" role="status" hidden></p>
+<div class="ejemplos" role="group" aria-label="Frases de ejemplo">
+<button type="button" class="boton" data-ej="familiar">Falso familiar</button>
+<button type="button" class="boton" data-ej="banco">Falso banco</button>
+</div>
+</section>
+<section class="alerta">
+<p><strong>Así suena una voz creada por IA.</strong> Si una llamada te pide dinero con prisa, <strong>cuelga y llama tú</strong>.</p>
+</section>
+<section class="tarjeta">
+<h2>¿Qué es clonar una voz?</h2>
+<p>Con unos segundos de audio, un programa puede copiar la voz de una persona y hacerle decir cualquier cosa.</p>
+<p class="nota">Aquí no se copia la voz de nadie: son voces de tu aparato. No escribas datos personales.</p>
+</section>
+</div>
+</main>
+<script src="js/sim.397855d26b.js"></script>
+<script type="module" src="js/modulo.f6e6cdccaf.js"></script>
+</body>
+</html>
