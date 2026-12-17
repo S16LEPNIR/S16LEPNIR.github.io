@@ -1,0 +1,613 @@
+{
+  "nota": "Palabras doradas (×3) del simulador 'Escribe con dos pulgares': 30 por nivel, 150 en total. Definiciones breves redactadas para personas mayores a partir del Diccionario de la lengua española (RAE). Niveles 1-4: sin tildes ni ñ. Nivel 5: con tildes o ñ.",
+  "nivel1": [
+    {
+      "palabra": "orza",
+      "definicion": "Vasija de barro, alta y sin asas, que se usaba para guardar alimentos."
+    },
+    {
+      "palabra": "aura",
+      "definicion": "Brisa suave. También, el halo o ambiente que parece rodear a una persona."
+    },
+    {
+      "palabra": "garbo",
+      "definicion": "Gracia y desenvoltura al moverse o al hacer las cosas."
+    },
+    {
+      "palabra": "terso",
+      "definicion": "Liso, sin arrugas. Se dice, por ejemplo, de la piel."
+    },
+    {
+      "palabra": "nimio",
+      "definicion": "Insignificante, de muy poca importancia."
+    },
+    {
+      "palabra": "ufano",
+      "definicion": "Orgulloso y satisfecho de sí mismo o de algo que ha hecho."
+    },
+    {
+      "palabra": "brete",
+      "definicion": "Aprieto, situación difícil de la que cuesta salir."
+    },
+    {
+      "palabra": "cuita",
+      "definicion": "Pena, preocupación o desgracia."
+    },
+    {
+      "palabra": "ducho",
+      "definicion": "Experto, muy hábil en algo por haberlo hecho muchas veces."
+    },
+    {
+      "palabra": "ajuar",
+      "definicion": "Conjunto de ropa, muebles y objetos de una casa. Antes, lo que aportaba la novia al casarse."
+    },
+    {
+      "palabra": "alud",
+      "definicion": "Gran masa de nieve que se desprende de una montaña y cae con fuerza."
+    },
+    {
+      "palabra": "atril",
+      "definicion": "Mueble pequeño que sostiene un libro o una partitura abiertos para leerlos."
+    },
+    {
+      "palabra": "bruma",
+      "definicion": "Niebla, sobre todo la que se forma sobre el mar."
+    },
+    {
+      "palabra": "cenit",
+      "definicion": "Punto más alto del cielo sobre nuestra cabeza. También, el momento de mayor esplendor de algo."
+    },
+    {
+      "palabra": "gesta",
+      "definicion": "Hazaña, hecho memorable digno de recordarse."
+    },
+    {
+      "palabra": "hito",
+      "definicion": "Acontecimiento muy importante. También, poste o piedra que marca un límite o un camino."
+    },
+    {
+      "palabra": "nimbo",
+      "definicion": "Aureola de luz que rodea la cabeza de los santos. También, un tipo de nube gris de lluvia."
+    },
+    {
+      "palabra": "ocaso",
+      "definicion": "Puesta del sol. También, el final o la decadencia de algo."
+    },
+    {
+      "palabra": "raudo",
+      "definicion": "Rápido, veloz."
+    },
+    {
+      "palabra": "tedio",
+      "definicion": "Aburrimiento, cansancio de algo que no interesa."
+    },
+    {
+      "palabra": "urbe",
+      "definicion": "Ciudad grande y con mucha población."
+    },
+    {
+      "palabra": "vate",
+      "definicion": "Poeta. Antiguamente, también adivino."
+    },
+    {
+      "palabra": "yunta",
+      "definicion": "Pareja de animales, como bueyes o mulas, que trabajan juntos en el campo."
+    },
+    {
+      "palabra": "zarza",
+      "definicion": "Arbusto con espinas que da moras."
+    },
+    {
+      "palabra": "albor",
+      "definicion": "Luz del amanecer. También, el comienzo de algo."
+    },
+    {
+      "palabra": "ardid",
+      "definicion": "Truco astuto para conseguir algo."
+    },
+    {
+      "palabra": "tez",
+      "definicion": "Piel de la cara."
+    },
+    {
+      "palabra": "pira",
+      "definicion": "Hoguera grande."
+    },
+    {
+      "palabra": "boato",
+      "definicion": "Lujo y ostentación exagerados."
+    },
+    {
+      "palabra": "cofia",
+      "definicion": "Gorro de tela que llevaban, por ejemplo, las enfermeras o las doncellas."
+    }
+  ],
+  "nivel2": [
+    {
+      "palabra": "fulgor",
+      "definicion": "Resplandor, brillo intenso."
+    },
+    {
+      "palabra": "candor",
+      "definicion": "Inocencia, sinceridad y pureza de ánimo."
+    },
+    {
+      "palabra": "brizna",
+      "definicion": "Hebra o parte muy pequeña y delgada de algo, como una brizna de hierba."
+    },
+    {
+      "palabra": "albur",
+      "definicion": "Azar, suerte de la que depende el resultado de algo."
+    },
+    {
+      "palabra": "pulcro",
+      "definicion": "Limpio, aseado y cuidado en el aspecto."
+    },
+    {
+      "palabra": "atisbo",
+      "definicion": "Indicio o señal muy leve de algo."
+    },
+    {
+      "palabra": "acicate",
+      "definicion": "Estímulo, aquello que anima a hacer algo."
+    },
+    {
+      "palabra": "adalid",
+      "definicion": "Líder o defensor destacado de una causa."
+    },
+    {
+      "palabra": "anaquel",
+      "definicion": "Estante o balda de un armario o una librería."
+    },
+    {
+      "palabra": "bonanza",
+      "definicion": "Tiempo tranquilo en el mar. También, época de prosperidad."
+    },
+    {
+      "palabra": "cachaza",
+      "definicion": "Lentitud y calma excesivas al hacer las cosas."
+    },
+    {
+      "palabra": "desidia",
+      "definicion": "Dejadez, falta de cuidado o de interés."
+    },
+    {
+      "palabra": "dicha",
+      "definicion": "Felicidad."
+    },
+    {
+      "palabra": "donaire",
+      "definicion": "Gracia y soltura al hablar o al moverse."
+    },
+    {
+      "palabra": "enjuto",
+      "definicion": "Delgado, de pocas carnes."
+    },
+    {
+      "palabra": "estela",
+      "definicion": "Rastro que deja algo al moverse, como un barco en el agua."
+    },
+    {
+      "palabra": "halago",
+      "definicion": "Alabanza, cumplido que se dice para agradar."
+    },
+    {
+      "palabra": "hogaza",
+      "definicion": "Pan grande y redondo."
+    },
+    {
+      "palabra": "jaleo",
+      "definicion": "Alboroto, ruido y desorden."
+    },
+    {
+      "palabra": "lozano",
+      "definicion": "Fresco, de aspecto sano y lleno de vida."
+    },
+    {
+      "palabra": "mesura",
+      "definicion": "Moderación, prudencia en lo que se dice o se hace."
+    },
+    {
+      "palabra": "quimera",
+      "definicion": "Sueño o ilusión imposible de cumplir."
+    },
+    {
+      "palabra": "talante",
+      "definicion": "Humor o disposición de ánimo de una persona."
+    },
+    {
+      "palabra": "umbral",
+      "definicion": "Parte baja de la entrada de una puerta. También, el comienzo de algo."
+    },
+    {
+      "palabra": "vergel",
+      "definicion": "Huerto con muchas flores y árboles frutales."
+    },
+    {
+      "palabra": "zozobra",
+      "definicion": "Inquietud, angustia."
+    },
+    {
+      "palabra": "alhaja",
+      "definicion": "Joya. También, cualquier cosa de mucho valor."
+    },
+    {
+      "palabra": "barullo",
+      "definicion": "Desorden y confusión, sobre todo de mucha gente."
+    },
+    {
+      "palabra": "candil",
+      "definicion": "Lámpara antigua de aceite."
+    },
+    {
+      "palabra": "dintel",
+      "definicion": "Parte de arriba de una puerta o una ventana."
+    }
+  ],
+  "nivel3": [
+    {
+      "palabra": "arrebol",
+      "definicion": "Color rojo de las nubes cuando las ilumina el sol, sobre todo al atardecer."
+    },
+    {
+      "palabra": "sosiego",
+      "definicion": "Tranquilidad, calma."
+    },
+    {
+      "palabra": "alborada",
+      "definicion": "El tiempo del amanecer. También, la música que se toca al amanecer."
+    },
+    {
+      "palabra": "jolgorio",
+      "definicion": "Fiesta alegre y bulliciosa."
+    },
+    {
+      "palabra": "efluvio",
+      "definicion": "Emanación de algo muy sutil, como un aroma."
+    },
+    {
+      "palabra": "arcano",
+      "definicion": "Secreto, misterioso, difícil de conocer."
+    },
+    {
+      "palabra": "alcurnia",
+      "definicion": "Linaje, ascendencia de una familia, sobre todo si es noble."
+    },
+    {
+      "palabra": "almazara",
+      "definicion": "Molino donde se hace el aceite de oliva."
+    },
+    {
+      "palabra": "altozano",
+      "definicion": "Cerro pequeño en un terreno llano."
+    },
+    {
+      "palabra": "arrullo",
+      "definicion": "Canto suave para dormir a un niño. También, el sonido de las palomas."
+    },
+    {
+      "palabra": "azahar",
+      "definicion": "Flor blanca y perfumada del naranjo y el limonero."
+    },
+    {
+      "palabra": "baluarte",
+      "definicion": "Parte de una fortificación. También, aquello que sirve de amparo o defensa."
+    },
+    {
+      "palabra": "bisbiseo",
+      "definicion": "Acción de hablar muy bajito, casi susurrando."
+    },
+    {
+      "palabra": "candidez",
+      "definicion": "Inocencia, falta de malicia."
+    },
+    {
+      "palabra": "centella",
+      "definicion": "Rayo, chispa. También, persona o cosa muy rápida."
+    },
+    {
+      "palabra": "chubasco",
+      "definicion": "Lluvia fuerte que dura poco."
+    },
+    {
+      "palabra": "embeleso",
+      "definicion": "Estado de quien está encantado o cautivado por algo."
+    },
+    {
+      "palabra": "emporio",
+      "definicion": "Lugar donde hay mucho comercio y riqueza."
+    },
+    {
+      "palabra": "gazapo",
+      "definicion": "Cría de conejo. También, error que se comete al hablar o escribir."
+    },
+    {
+      "palabra": "letargo",
+      "definicion": "Sueño profundo y prolongado, adormecimiento."
+    },
+    {
+      "palabra": "lisonja",
+      "definicion": "Alabanza que se dice para agradar a alguien."
+    },
+    {
+      "palabra": "marasmo",
+      "definicion": "Paralización, falta de actividad."
+    },
+    {
+      "palabra": "regocijo",
+      "definicion": "Alegría muy grande."
+    },
+    {
+      "palabra": "remanso",
+      "definicion": "Lugar de un río donde el agua corre lenta y tranquila."
+    },
+    {
+      "palabra": "sigiloso",
+      "definicion": "Que actúa en silencio, sin hacerse notar."
+    },
+    {
+      "palabra": "trasiego",
+      "definicion": "Ir y venir constante de personas o cosas."
+    },
+    {
+      "palabra": "zalamero",
+      "definicion": "Que halaga con caricias o palabras dulces."
+    },
+    {
+      "palabra": "aljibe",
+      "definicion": "Depósito, normalmente bajo tierra, para guardar agua de lluvia."
+    },
+    {
+      "palabra": "tertulia",
+      "definicion": "Reunión de personas que se juntan con frecuencia para conversar."
+    },
+    {
+      "palabra": "argucia",
+      "definicion": "Argumento ingenioso pero engañoso."
+    }
+  ],
+  "nivel4": [
+    {
+      "palabra": "acervo",
+      "definicion": "Conjunto de bienes, costumbres o conocimientos que comparte un grupo."
+    },
+    {
+      "palabra": "zaherir",
+      "definicion": "Decir o hacer algo que hiere o humilla a otra persona."
+    },
+    {
+      "palabra": "inefable",
+      "definicion": "Tan grande o tan bonito que no se puede expresar con palabras."
+    },
+    {
+      "palabra": "sempiterno",
+      "definicion": "Que dura siempre, que no tiene fin."
+    },
+    {
+      "palabra": "zascandil",
+      "definicion": "Persona inquieta y enredadora, que va de un lado a otro sin hacer nada de provecho."
+    },
+    {
+      "palabra": "mequetrefe",
+      "definicion": "Persona entrometida, de poca formalidad o provecho."
+    },
+    {
+      "palabra": "abigarrado",
+      "definicion": "De muchos colores mal combinados. También, mezclado sin orden."
+    },
+    {
+      "palabra": "alharaca",
+      "definicion": "Exageración al mostrar un sentimiento, como la sorpresa o el enfado."
+    },
+    {
+      "palabra": "aquelarre",
+      "definicion": "Reunión nocturna de brujas, según las leyendas."
+    },
+    {
+      "palabra": "batiburrillo",
+      "definicion": "Mezcla de cosas sin orden ni concierto."
+    },
+    {
+      "palabra": "cabizbajo",
+      "definicion": "Con la cabeza inclinada hacia abajo, normalmente por tristeza."
+    },
+    {
+      "palabra": "chascarrillo",
+      "definicion": "Chiste breve o anécdota graciosa."
+    },
+    {
+      "palabra": "desbarajuste",
+      "definicion": "Desorden, confusión."
+    },
+    {
+      "palabra": "entelequia",
+      "definicion": "Cosa irreal, que solo existe en la imaginación."
+    },
+    {
+      "palabra": "escaramuza",
+      "definicion": "Pelea o riña breve y de poca importancia."
+    },
+    {
+      "palabra": "esplendor",
+      "definicion": "Brillo, grandeza, momento de máxima belleza."
+    },
+    {
+      "palabra": "farfullar",
+      "definicion": "Hablar muy deprisa y de forma confusa."
+    },
+    {
+      "palabra": "hacendoso",
+      "definicion": "Que trabaja con empeño en las tareas de la casa."
+    },
+    {
+      "palabra": "mamotreto",
+      "definicion": "Libro u objeto muy grande, pesado y poco práctico."
+    },
+    {
+      "palabra": "menesteroso",
+      "definicion": "Necesitado, que no tiene lo necesario para vivir."
+    },
+    {
+      "palabra": "nostalgia",
+      "definicion": "Tristeza por el recuerdo de algo querido que ya pasó o que está lejos."
+    },
+    {
+      "palabra": "ocurrencia",
+      "definicion": "Idea graciosa o inesperada."
+    },
+    {
+      "palabra": "parsimonia",
+      "definicion": "Lentitud y calma excesivas."
+    },
+    {
+      "palabra": "perogrullada",
+      "definicion": "Verdad tan evidente que resulta tonto decirla."
+    },
+    {
+      "palabra": "plenilunio",
+      "definicion": "Luna llena."
+    },
+    {
+      "palabra": "repantigarse",
+      "definicion": "Sentarse con mucha comodidad, estirándose en el asiento."
+    },
+    {
+      "palabra": "rimbombante",
+      "definicion": "Llamativo y ostentoso en exceso."
+    },
+    {
+      "palabra": "tiquismiquis",
+      "definicion": "Persona que se fija demasiado en los pequeños detalles."
+    },
+    {
+      "palabra": "trapisonda",
+      "definicion": "Lío, enredo."
+    },
+    {
+      "palabra": "zarandaja",
+      "definicion": "Cosa menuda, sin valor ni importancia."
+    }
+  ],
+  "nivel5": [
+    {
+      "palabra": "efímero",
+      "definicion": "Que dura muy poco tiempo."
+    },
+    {
+      "palabra": "añoranza",
+      "definicion": "Tristeza por la ausencia o pérdida de alguien o de algo querido."
+    },
+    {
+      "palabra": "lúgubre",
+      "definicion": "Triste, sombrío, que da sensación de pena."
+    },
+    {
+      "palabra": "baladí",
+      "definicion": "De poca importancia."
+    },
+    {
+      "palabra": "ensoñación",
+      "definicion": "Ensueño, fantasía en la que uno se queda como soñando despierto."
+    },
+    {
+      "palabra": "arrumaco",
+      "definicion": "Demostración de cariño con gestos o caricias."
+    },
+    {
+      "palabra": "cuchipanda",
+      "definicion": "Comida que hacen varias personas juntas, con alegría y bulla."
+    },
+    {
+      "palabra": "murciélago",
+      "definicion": "Mamífero volador nocturno. Curiosidad: contiene las cinco vocales."
+    },
+    {
+      "palabra": "ápice",
+      "definicion": "Punta o extremo de algo. También, una parte muy pequeña: «ni un ápice»."
+    },
+    {
+      "palabra": "ágape",
+      "definicion": "Comida o banquete para celebrar algo."
+    },
+    {
+      "palabra": "álgido",
+      "definicion": "El momento culminante de algo. También, muy frío."
+    },
+    {
+      "palabra": "cándido",
+      "definicion": "Inocente, sin malicia."
+    },
+    {
+      "palabra": "ínclito",
+      "definicion": "Ilustre, famoso por sus méritos."
+    },
+    {
+      "palabra": "pétreo",
+      "definicion": "De piedra, o duro como ella."
+    },
+    {
+      "palabra": "atónito",
+      "definicion": "Muy sorprendido, asombrado."
+    },
+    {
+      "palabra": "parangón",
+      "definicion": "Comparación, semejanza: «sin parangón» significa que no hay nada igual."
+    },
+    {
+      "palabra": "ecuánime",
+      "definicion": "Imparcial, que juzga con equilibrio."
+    },
+    {
+      "palabra": "sinfín",
+      "definicion": "Gran cantidad, infinidad."
+    },
+    {
+      "palabra": "vaivén",
+      "definicion": "Movimiento de ida y vuelta."
+    },
+    {
+      "palabra": "carmesí",
+      "definicion": "Color rojo muy intenso."
+    },
+    {
+      "palabra": "ñoño",
+      "definicion": "Soso, cursi o excesivamente delicado."
+    },
+    {
+      "palabra": "terruño",
+      "definicion": "Tierra natal, el lugar al que uno se siente muy unido."
+    },
+    {
+      "palabra": "pedigüeño",
+      "definicion": "Que pide con mucha frecuencia e insistencia."
+    },
+    {
+      "palabra": "desaliño",
+      "definicion": "Descuido en el aspecto o en la forma de vestir."
+    },
+    {
+      "palabra": "añejo",
+      "definicion": "Que tiene mucho tiempo, como un vino añejo."
+    },
+    {
+      "palabra": "retahíla",
+      "definicion": "Serie larga de cosas dichas una detrás de otra."
+    },
+    {
+      "palabra": "galimatías",
+      "definicion": "Lenguaje confuso, muy difícil de entender."
+    },
+    {
+      "palabra": "bálsamo",
+      "definicion": "Sustancia que alivia. También, consuelo."
+    },
+    {
+      "palabra": "crisálida",
+      "definicion": "Fase de la mariposa en la que está encerrada en su capullo."
+    },
+    {
+      "palabra": "esdrújula",
+      "definicion": "Palabra con el acento en la antepenúltima sílaba, como «esdrújula»."
+    }
+  ]
+}

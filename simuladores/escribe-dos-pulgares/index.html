@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#E6E3DE">
+<meta name="description" content="Juego para aprender a escribir en el teclado del móvil con los dos pulgares.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Escribe con dos pulgares · CIBERAULA</title>
+<link rel="stylesheet" href="css/sim.b47d9dec18.css">
+</head>
+<body>
+<section id="qr" class="pantalla pantalla--qr" hidden>
+<header class="barra-sim">
+<a class="barra-volver" href="/practicar/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span class="ca-pc">Volver a CIBERAULA</span><span class="ca-movil">Volver</span></a>
+<p class="barra-aviso" role="note">Juego de práctica · Nada sale de tu móvil</p>
+</header>
+<main class="qr">
+<div class="qr__tarjeta">
+<div class="qr__codigo" id="qr-codigo"></div>
+<div class="qr__texto">
+<p class="qr__sobre">Escribe con dos pulgares</p>
+<h1>Este simulador está pensado para el móvil.</h1>
+<p>Escanea este código para abrirlo en tu teléfono.</p>
+<a class="boton boton--negro" href="/practicar/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Volver a CIBERAULA</a>
+</div>
+</div>
+<div class="motivo" aria-hidden="true"></div>
+</main>
+</section>
+<section id="inicio" class="pantalla pantalla--inicio" hidden>
+<header class="barra-sim">
+<a class="barra-volver" href="/practicar/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span class="ca-pc">Volver a CIBERAULA</span><span class="ca-movil">Volver</span></a>
+<p class="barra-aviso" role="note">Juego de práctica · Nada sale de tu móvil</p>
+</header>
+<main class="inicio">
+<div class="inicio__arriba">
+<button class="redondo b-sonido" type="button"></button>
+<div class="marcador" aria-label="Puntuación total"><i class="moneda" aria-hidden="true"></i><span class="marcador__n">0</span></div>
+<button class="redondo b-records" type="button" aria-label="Mis récords"></button>
+</div>
+<div class="inicio__titulo">
+<h1>Escribe con dos pulgares</h1>
+<div class="puntitos" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="naranja"></i><i></i><i></i><i></i><i></i></div>
+</div>
+<div class="modo-caja">
+<button class="modo" id="b-practicar" type="button">
+<span class="modo__ico"><svg viewBox="0 0 24 24"><path d="M3 19h5v-5h5V9h5V4h3"/></svg></span>
+<span class="modo__txt"><b>PRACTICAR</b><span>Aprende paso a paso, nivel a nivel.</span></span>
+</button>
+<div class="modo-pie"><span class="modo__nivel"><span class="mini-prog" id="practicar-puntos"></span><span id="practicar-nivel">Nivel 1</span></span><button class="chip" id="b-niveles" type="button">Niveles</button></div>
+</div>
+<button class="modo modo--libre" id="b-libre" type="button">
+<span class="modo__ico"><svg viewBox="0 0 24 24"><path d="M13 2.5 5 13.5h6l-1 8 8-11h-6z"/></svg></span>
+<span class="modo__txt"><b>MODO LIBRE</b><span>Pruebas variadas sin parar. ¡A por puntos!</span></span>
+</button>
+<div class="inicio__abajo">
+<button class="boton boton--oro" id="b-doradas" type="button"><span class="punto-oro" aria-hidden="true"></span>Mis palabras doradas <span class="cuenta" id="n-doradas">0</span></button>
+<button class="boton boton--claro" id="b-insignias" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="14.5" r="5.5"/><path d="M8.5 9.8 6 3.5h4l2 4 2-4h4l-2.5 6.3"/></svg>Mis insignias <span class="cuenta" id="n-insignias">0</span></button>
+</div>
+</main>
+</section>
+<section id="juego" class="pantalla pantalla--juego" hidden>
+<div class="capa-oro" aria-hidden="true"></div>
+<header class="cab">
+<div class="cab__izq">
+<button class="redondo" id="b-salir" type="button" aria-label="Salir al inicio"></button>
+<button class="redondo" id="b-ayuda" type="button" aria-label="Ver otra vez el tutorial"></button>
+<button class="redondo b-sonido" type="button"></button>
+</div>
+<div class="cab__der">
+<div class="marcador" aria-label="Puntuación total" aria-live="polite"><i class="moneda" aria-hidden="true"></i><span class="marcador__n">0</span></div>
+<button class="redondo b-records" type="button" aria-label="Mis récords"></button>
+</div>
+</header>
+<div class="nivel-fila">
+<span class="nivel-fila__txt" id="nivel-txt">Nivel 1</span>
+<div class="progreso" id="progreso" role="img"></div>
+<span class="nivel-fila__libre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2.5 5 13.5h6l-1 8 8-11h-6z"/></svg>Modo libre</span>
+<p class="festejo" id="festejo" hidden></p>
+</div>
+<div class="carril"></div>
+</section>
+<section id="tuto" class="pantalla pantalla--tuto" hidden aria-label="Tutorial">
+<div class="carril"></div>
+</section>
+<div id="girar" class="girar" hidden role="alert"><p>Gira el móvil para jugar</p></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<script type="module" src="js/modulo.aff5f8d906.js"></script>
+</body>
+</html>
